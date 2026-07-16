@@ -1,16 +1,18 @@
 # Library Management System
 
-A Java desktop application developed during a summer internship for managing library operations.
+A Java desktop application developed during a summer internship to manage library operations. The application allows users to manage books, borrow and return books, import and export Excel files, and store data using a MySQL database.
 
 ## Features
 
-- Add and list books
-- Borrow and return books
-- View loan records
-- MySQL database integration
-- Import data from Excel
+- Add new books to the library
+- Display all available books
+- Borrow books
+- Return borrowed books
+- View borrowed book records
+- Import books and loan records from Excel
 - Export books and loan records to Excel
-- Desktop interface built with Java Swing
+- MySQL database integration
+- User-friendly desktop interface built with Java Swing
 
 ## Technologies
 
@@ -21,16 +23,44 @@ A Java desktop application developed during a summer internship for managing lib
 - Apache POI
 - Maven
 
-## Database Configuration
+## Project Structure
 
-The application reads database credentials from these environment variables:
+```
+src/
+├── Database.java
+├── ExcelHandler.java
+├── LibraryGUI.java
+├── LibraryGUI.form
+└── Main.java
 
-```text
-LIBRARY_DB_USER
-LIBRARY_DB_PASSWORD
+pom.xml
+README.md
+.gitignore
 ```
 
-Do not upload real database passwords to GitHub.
+## Installation
+
+1. Clone the repository.
+
+```bash
+git clone https://github.com/sumeyyeyksl/LibraryManagementSystem.git
+```
+
+2. Install the required Maven dependencies.
+
+3. Configure your MySQL database.
+
+4. Update the database credentials in the environment variables or replace the placeholder values locally.
+
+5. Run the project.
+
+## Main Functionalities
+
+- Book Management
+- Borrow and Return Operations
+- Excel Import / Export
+- Database Management
+- Library Records Tracking
 
 ## Author
 
